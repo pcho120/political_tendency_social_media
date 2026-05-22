@@ -2,3 +2,9 @@
 data/
 output/
 *.xlsx
+
+x_api_keys.py
+api_keys.py
+*_api_keys.py
+__pycache__/
+
