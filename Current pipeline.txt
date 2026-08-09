@@ -1,0 +1,324 @@
+# X Profile Matching Pipeline
+
+## Objective
+
+Given a list of lawyers with:
+
+- Full Name
+- Law Firm
+
+Find the correct X (Twitter) profile while minimizing API usage and maximizing matching precision.
+
+False positives are significantly worse than false negatives.
+
+If confidence is insufficient, return **No Match**.
+
+---
+
+# Overall Design
+
+Serper is used ONLY for candidate generation.
+
+X API is used ONLY for identity validation.
+
+Never use X API to search for candidates.
+
+---
+
+# Pipeline
+
+Lawyer List
+↓
+Normalize Firm Name
+↓
+Serper Batch Search
+↓
+Generate Top 3–5 Candidate X Profiles
+↓
+Stage 1 Scoring (Serper Metadata Only)
+↓
+Candidate Ranking
+↓
+If Top1 is clearly better
+↓
+X API Lookup (Top1 only)
+
+Else
+
+```
+X API Lookup (Top2–3)
+
+↓
+```
+
+Stage 2 Scoring (Full X Profile)
+↓
+Accept Match
+or
+No Match
+
+---
+
+# Step 1 — Firm Name Normalization
+
+Many law firms appear differently on X.
+
+Examples:
+
+Official Name
+
+Kirkland & Ellis
+Latham & Watkins
+Paul, Weiss, Rifkind, Wharton & Garrison
+Skadden, Arps, Slate, Meagher & Flom
+
+Search Keyword
+
+Kirkland
+Latham
+Paul Weiss
+Skadden
+
+Maintain a searchable keyword for every firm.
+
+Do NOT search using the exact official firm name.
+
+---
+
+# Step 2 — Serper Search
+
+Search Query
+
+"{lawyer_name}" {firm_keyword} site:x.com
+
+Example
+
+"John Smith" Kirkland site:x.com
+
+Do NOT quote the firm keyword.
+
+Good
+
+"John Smith" Kirkland site:x.com
+
+Avoid
+
+"John Smith" "Kirkland & Ellis" site:x.com
+
+because X bios may contain:
+
+- Kirkland
+- Kirkland & Ellis
+- Kirkland and Ellis
+- K&E
+
+Google handles unquoted firm keywords much better.
+
+---
+
+# Step 3 — Candidate Generation
+
+From Serper organic results extract
+
+- Username
+- Display Name
+- URL
+- Snippet
+
+Keep only Top 3–5 candidates.
+
+Example
+
+https://x.com/jsmith
+
+↓
+
+jsmith
+
+---
+
+# Stage 1 Scoring (Serper Only)
+
+Use ONLY Serper metadata.
+
+Available information:
+
+- Display Name
+- Username
+- URL
+- Snippet
+
+DO NOT call X API during this stage.
+
+Suggested scoring:
+
+Exact full name ............. +50
+
+Last name match ............. +20
+
+Firm keyword in snippet ..... +40
+
+Attorney/Partner keywords ... +15
+
+Legal keywords .............. +10
+
+Different profession ........ -100
+
+Different company ........... -40
+
+Return ranked candidates.
+
+---
+
+# Candidate Selection
+
+If
+
+Top1 Score − Top2 Score ≥ 10
+
+Only validate Top1.
+
+Otherwise
+
+Validate Top2–3.
+
+Never validate every candidate.
+
+---
+
+# Step 4 — X API Validation
+
+Collect usernames selected from Stage 1.
+
+Use Batch Lookup whenever possible.
+
+Batch lookup is preferred because it reduces request count and improves throughput.
+
+Retrieve:
+
+- username
+- display name
+- full bio
+- verified
+- followers
+- following
+- location
+- website
+- public metrics
+- created_at
+
+Discard accounts that cannot be retrieved.
+
+---
+
+# Stage 2 Scoring (Full Profile)
+
+Use:
+
+- Full Bio
+- Display Name
+- Username
+- Verified
+- Website
+- Location
+- Public Metrics
+
+Suggested additions:
+
+Verified ............... +5
+
+Followers >100 ......... +3
+
+Recent activity ........ +5
+
+Official website ....... +5
+
+Recalculate confidence.
+
+Decision
+
+Score ≥ 80
+
+Accept Match
+
+Score 60–79
+
+Low Confidence
+
+Score <60
+
+No Match
+
+---
+
+# Optimization Rules
+
+Serper
+
+Use Batch API.
+
+Batch reduces HTTP requests but DOES NOT reduce Serper credits.
+
+One search still consumes one credit.
+
+Perform only ONE search per lawyer.
+
+Fallback search only if absolutely necessary.
+
+---
+
+# X API
+
+Never call X API for every candidate.
+
+Always perform candidate ranking first.
+
+Only validate realistic candidates.
+
+Use Batch Lookup whenever possible to reduce API requests.
+
+---
+
+# Cost Strategy
+
+Expected Scale
+
+50,000 lawyers
+
+↓
+
+Approximately 50,000 Serper searches
+
+↓
+
+Approximately 50,000 Serper credits
+
+↓
+
+Only one X API validation per lawyer in most cases.
+
+Only ambiguous matches require validation of Top2–3.
+
+---
+
+# Precision Policy
+
+Prioritize precision over recall.
+
+Returning "No Match" is preferred over returning the wrong profile.
+
+---
+
+# Core Principles
+
+Serper = Candidate Generation
+
+Serper Scoring = Initial Ranking
+
+X API = Identity Validation
+
+Batch Lookup = API Optimization
+
+Final Scoring = Entity Resolution
+
+The scoring system is the core of the entire pipeline.

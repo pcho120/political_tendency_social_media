@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import pandas as pd
 
-INPUT_PATH = "attorney_list.xlsx"
+INPUT_PATH = "Attorneys.xlsx"
 OUTPUT_PATH = "attorney_list_split.xlsx"
 NAME_COL = "Attorney Name"
 
@@ -28,28 +28,40 @@ def split_name(full: object) -> tuple[str, str]:
 
 
 def main() -> None:
-    df = pd.read_excel(INPUT_PATH)
+    # Read the 'Attorneys' sheet explicitly (the file contains multiple sheets)
+    df = pd.read_excel(INPUT_PATH, sheet_name="Attorneys")
 
     if NAME_COL not in df.columns:
         raise SystemExit(f"Column '{NAME_COL}' not found. Columns: {list(df.columns)}")
 
+    # Compute split names using existing logic
     split = df[NAME_COL].map(split_name)
     df["First Name"] = [s[0] for s in split]
     df["Last Name"] = [s[1] for s in split]
 
-    cols = list(df.columns)
-    cols.remove("First Name")
-    cols.remove("Last Name")
-    insert_at = cols.index(NAME_COL) + 1
-    cols = cols[:insert_at] + ["First Name", "Last Name"] + cols[insert_at:]
-    df = df[cols]
+    # Ensure required columns exist; if missing, create as empty strings
+    required_input_cols = ["Firm", NAME_COL, "Title", "Profile URL"]
+    for col in required_input_cols:
+        if col not in df.columns:
+            df[col] = ""
+
+    # Keep only the six specified columns in this order
+    keep_cols = ["Firm", NAME_COL, "First Name", "Last Name", "Title", "Profile URL"]
+    df = df[keep_cols]
+
+    # Drop rows where both First Name and Last Name are empty
+    df = df[~((df["First Name"] == "") & (df["Last Name"] == ""))]
+
+    # Drop duplicates based on (Firm, First Name, Last Name)
+    df = df.drop_duplicates(subset=["Firm", "First Name", "Last Name"])
 
     df.to_excel(OUTPUT_PATH, index=False)
 
     total = len(df)
-    empty = (df["First Name"] == "").sum()
+    empty = ((df["First Name"] == "") & (df["Last Name"] != "")).sum()
+    empty_first = (df["First Name"] == "").sum()
     print(f"Rows: {total}")
-    print(f"Empty names: {empty}")
+    print(f"Empty first names: {empty_first}")
     print(f"Wrote: {OUTPUT_PATH}")
     print(df[[NAME_COL, "First Name", "Last Name"]].head(10).to_string(index=False))
 

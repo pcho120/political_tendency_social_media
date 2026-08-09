@@ -1,0 +1,8 @@
+syntax OK
+returncode: 0
+stdout: Wrote empty attorney_handles_verified.xlsx.
+
+stderr: WARNING: TWITTER_BEARER_TOKEN looks like a placeholder. Running in dry-run mode; all rows will be marked Verified=False.
+WARNING: attorney_x_handles.xlsx not found. Writing empty output.
+
+importable

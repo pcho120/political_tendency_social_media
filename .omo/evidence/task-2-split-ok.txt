@@ -1,0 +1,14 @@
+Rows: 53467
+Empty first names: 0
+Wrote: attorney_list_split.xlsx
+                Attorney Name First Name    Last Name
+                Mark W. Smith       Mark        Smith
+                Thomas Giblin     Thomas       Giblin
+       Laura Elizabeth Bladow      Laura       Bladow
+              Jonathan Lauras   Jonathan       Lauras
+                 Amy Feinberg        Amy     Feinberg
+               Page Not Found       Page        Found
+           Samantha M. Laufer   Samantha       Laufer
+             Heather Artinian    Heather     Artinian
+Jansen Mackenzie VanderMeulen     Jansen VanderMeulen
+                  Nick Fisher       Nick       Fisher

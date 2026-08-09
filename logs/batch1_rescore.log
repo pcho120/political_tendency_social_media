@@ -1,0 +1,1073 @@
+  [net error] 502 Server Error: Bad Gateway for url: https://google.serper.dev/search
+ERROR: Serper rejected request (400): {"message":"Not enough credits","statusCode":400}
+This is a code bug, not a transient error. Stopping.
+Loaded 1000 rows from data/batch_rescore_1000.csv
+Resuming: 53567 rows already in attorney_x_handles.xlsx
+[1/1000] Mark Smith @ Latham
+  -> @VoteMarkSmith [last-match] from 11 candidate(s)
+[2/1000] Thomas Giblin @ Latham
+  -> (none) [none] from 1 candidate(s)
+[3/1000] Laura Bladow @ Latham
+  -> (none) [none] from 0 candidate(s)
+[4/1000] Jonathan Lauras @ Latham
+  -> (none) [none] from 0 candidate(s)
+[5/1000] Amy Feinberg @ Latham
+  -> (none) [none] from 1 candidate(s)
+[6/1000] Page Found @ Latham
+  -> (none) [none] from 2 candidate(s)
+[7/1000] Samantha Laufer @ Latham
+  -> (none) [none] from 0 candidate(s)
+[8/1000] Heather Artinian @ Latham
+  -> (none) [none] from 0 candidate(s)
+[9/1000] Jansen VanderMeulen @ Latham
+  -> (none) [none] from 0 candidate(s)
+[10/1000] Nick Fisher @ Latham
+  -> (none) [none] from 2 candidate(s)
+[11/1000] Joseph Teresi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[12/1000] Natalie Sanchez @ Latham
+  -> @itsnatysanchez [last-match] from 2 candidate(s)
+[13/1000] Nayanthika Ramakrishnan @ Latham
+  -> (none) [none] from 0 candidate(s)
+[14/1000] I. Meyer @ Latham
+  -> (none) [none] from 0 candidate(s)
+[15/1000] Wesley Tiu @ Latham
+  -> (none) [none] from 0 candidate(s)
+[16/1000] Isaac Ashworth @ Latham
+  -> (none) [none] from 0 candidate(s)
+[17/1000] Ann Bright @ Latham
+  -> (none) [none] from 0 candidate(s)
+[18/1000] Kate Johnstone @ Latham
+  -> (none) [none] from 0 candidate(s)
+[19/1000] Nick Eberhart @ Latham
+  -> (none) [none] from 0 candidate(s)
+[20/1000] William Page @ Latham
+  -> (none) [none] from 5 candidate(s)
+[21/1000] Eirene Kim @ Latham
+  -> (none) [none] from 0 candidate(s)
+[22/1000] Will Coughlin @ Latham
+  -> (none) [none] from 0 candidate(s)
+[23/1000] Alexa Nakamura @ Latham
+  -> (none) [none] from 0 candidate(s)
+[24/1000] Kristen Haight @ Latham
+  -> (none) [none] from 0 candidate(s)
+[25/1000] Kristen Previto @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 25 new rows]
+[26/1000] Paul Dolman @ Latham
+  -> (none) [none] from 1 candidate(s)
+[27/1000] Ebba Gebisa @ Latham
+  -> (none) [none] from 0 candidate(s)
+[28/1000] Daphné Eycken @ Latham
+  -> (none) [none] from 1 candidate(s)
+[29/1000] Khayam Amin @ Latham
+  -> (none) [none] from 0 candidate(s)
+[30/1000] Han Liu @ Latham
+  -> (none) [none] from 1 candidate(s)
+[31/1000] Magda Farhat @ Latham
+  -> (none) [none] from 0 candidate(s)
+[32/1000] Jennifer Boyd @ Latham
+  -> (none) [none] from 1 candidate(s)
+[33/1000] Raymond Gans @ Latham
+  -> (none) [none] from 0 candidate(s)
+[34/1000] Josephine Macintosh @ Latham
+  -> (none) [none] from 0 candidate(s)
+[35/1000] Sara Johnson @ Latham
+  -> @johnsonsara43 [last-match] from 1 candidate(s)
+[36/1000] Tyler Krenek @ Latham
+  -> (none) [none] from 0 candidate(s)
+[37/1000] Hugo Cliff @ Latham
+  -> (none) [none] from 0 candidate(s)
+[38/1000] Lauren Chapple @ Latham
+  -> (none) [none] from 1 candidate(s)
+[39/1000] Susan Parker @ Latham
+  -> (none) [none] from 3 candidate(s)
+[40/1000] A. Antola @ Latham
+  -> (none) [none] from 6 candidate(s)
+[41/1000] Aakanksha Sinha @ Latham
+  -> (none) [none] from 0 candidate(s)
+[42/1000] Aakash Sardana @ Latham
+  -> (none) [none] from 0 candidate(s)
+[43/1000] Aamir Virani @ Latham
+  -> (none) [none] from 0 candidate(s)
+[44/1000] Aaron Bernstein @ Latham
+  -> @bernstein_teach [last-match] from 2 candidate(s)
+[45/1000] Aaron Bradley @ Latham
+  -> (none) [none] from 3 candidate(s)
+[46/1000] Aaron Chiu @ Latham
+  -> (none) [none] from 1 candidate(s)
+[47/1000] Aaron Gardner @ Latham
+  -> @asgardner11 [last-match] from 4 candidate(s)
+[48/1000] Aaron Gilbride @ Latham
+  -> (none) [none] from 1 candidate(s)
+[49/1000] Aaron Tso @ Latham
+  -> (none) [none] from 0 candidate(s)
+[50/1000] Aaron Friberg @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 50 new rows]
+[51/1000] Abdullah Alsaeed @ Latham
+  -> (none) [none] from 0 candidate(s)
+[52/1000] Abby Timmons @ Latham
+  -> (none) [none] from 0 candidate(s)
+[53/1000] Abhay Lele @ Latham
+  -> (none) [none] from 0 candidate(s)
+[54/1000] South Qureshi @ Latham
+  -> @zamaan_qureshi [last-match] from 3 candidate(s)
+[55/1000] Latham Companies @ Latham
+  -> (none) [none] from 0 candidate(s)
+[56/1000] Abigail Abbott @ Latham
+  -> (none) [none] from 0 candidate(s)
+[57/1000] Abigail Keyes @ Latham
+  -> (none) [none] from 0 candidate(s)
+[58/1000] Abigail Smith @ Latham
+  -> @PikeSmith [last-match] from 5 candidate(s)
+[59/1000] Adam Deutsch @ Latham
+  -> @ADeutschLaw [last-match] from 8 candidate(s)
+[60/1000] Achraf Farraj @ Latham
+  -> (none) [none] from 0 candidate(s)
+[61/1000] Adam Fovent @ Latham
+  -> (none) [none] from 0 candidate(s)
+[62/1000] Adam Gelardi @ Latham
+  -> (none) [none] from 1 candidate(s)
+[63/1000] Adam Goldberg @ Latham
+  -> @ajgoldberg [last-match] from 10 candidate(s)
+[64/1000] Adam Greenfield @ Latham
+  -> (none) [none] from 1 candidate(s)
+[65/1000] Adam Herrera @ Latham
+  -> (none) [none] from 0 candidate(s)
+[66/1000] Adam Kestenbaum @ Latham
+  -> (none) [none] from 0 candidate(s)
+[67/1000] Adam Peterson @ Latham
+  -> @APetersonReport [last-match] from 2 candidate(s)
+[68/1000] Adam Ravin @ Latham
+  -> (none) [none] from 0 candidate(s)
+[69/1000] Adam Sullins @ Latham
+  -> (none) [none] from 1 candidate(s)
+[70/1000] Adam Weber @ Latham
+  -> @adamweber3 [last-match] from 4 candidate(s)
+[71/1000] Aditi Sharma @ Latham
+  -> (none) [none] from 0 candidate(s)
+[72/1000] Adrian Davis @ Latham
+  -> @adrianfdavis [last-match] from 1 candidate(s)
+[73/1000] Adrian Grocock @ Latham
+  -> (none) [none] from 0 candidate(s)
+[74/1000] Adrian Fong @ Latham
+  -> (none) [none] from 0 candidate(s)
+[75/1000] Adrian Pandza @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 75 new rows]
+[76/1000] Adrianna Robakowski @ Latham
+  -> (none) [none] from 0 candidate(s)
+[77/1000] Adrien Couvrecelle @ Latham
+  -> (none) [none] from 0 candidate(s)
+[78/1000] Agnes Cloarec @ Latham
+  -> (none) [none] from 0 candidate(s)
+[79/1000] Adrien Giraud @ Latham
+  -> (none) [none] from 1 candidate(s)
+[80/1000] Ahmed Frehat @ Latham
+  -> @frehat_ayham [last-match] from 1 candidate(s)
+[81/1000] Ahmed Banna @ Latham
+  -> (none) [none] from 0 candidate(s)
+[82/1000] Ahmed el @ Latham
+  -> @aelkhamloussy [initial-last] from 15 candidate(s)
+[83/1000] Aida Vajzovic @ Latham
+  -> (none) [none] from 0 candidate(s)
+[84/1000] Aiyanna Sanders @ Latham
+  -> (none) [none] from 0 candidate(s)
+[85/1000] Alexander Yoxsimer @ Latham
+  -> (none) [none] from 5 candidate(s)
+[86/1000] Ajay Agarwal @ Latham
+  -> @ajayagarwalhk [last-match] from 9 candidate(s)
+[87/1000] Al Pfeiffer @ Latham
+  -> (none) [none] from 1 candidate(s)
+[88/1000] Alain Traill @ Latham
+  -> (none) [none] from 1 candidate(s)
+[89/1000] Alain Georges @ Latham
+  -> (none) [none] from 1 candidate(s)
+[90/1000] Alan Avery @ Latham
+  -> (none) [none] from 1 candidate(s)
+[91/1000] Alan Devlin @ Latham
+  -> (none) [none] from 1 candidate(s)
+[92/1000] Alan Kimball @ Latham
+  -> (none) [none] from 0 candidate(s)
+[93/1000] Alan Dyke @ Latham
+  -> (none) [none] from 0 candidate(s)
+[94/1000] Alan Clark @ Latham
+  -> @AlanClark4AR [last-match] from 6 candidate(s)
+[95/1000] Alan Rothenberg @ Latham
+  -> (none) [none] from 0 candidate(s)
+[96/1000] Alastair Mackichan @ Latham
+  -> (none) [none] from 0 candidate(s)
+[97/1000] Latham Education @ Latham
+  -> (none) [none] from 1 candidate(s)
+[98/1000] Alec Hampton @ Latham
+  -> (none) [none] from 0 candidate(s)
+[99/1000] Alejandro Ortiz @ Latham
+  -> (none) [none] from 3 candidate(s)
+[100/1000] Alessandro Bertolazzi @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 100 new rows]
+[101/1000] Alena McCorkle @ Latham
+  -> (none) [none] from 0 candidate(s)
+[102/1000] Alessia Coppi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[103/1000] Alex Bogdon @ Latham
+  -> (none) [none] from 0 candidate(s)
+[104/1000] Alex Despotovic @ Latham
+  -> (none) [none] from 0 candidate(s)
+[105/1000] Alex Greer @ Latham
+  -> (none) [none] from 0 candidate(s)
+[106/1000] Alex Grabowski @ Latham
+  -> (none) [none] from 0 candidate(s)
+[107/1000] Alex Harris @ Latham
+  -> @harrisalexc [last-match] from 6 candidate(s)
+[108/1000] Alexandra Kandalaft @ Latham
+  -> (none) [none] from 0 candidate(s)
+[109/1000] Alex Kassai @ Latham
+  -> (none) [none] from 1 candidate(s)
+[110/1000] Alex Siemers @ Latham
+  -> (none) [none] from 0 candidate(s)
+[111/1000] Alex Stuart-Lovell @ Latham
+  -> (none) [none] from 0 candidate(s)
+[112/1000] W. Voxman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[113/1000] Alex Wyman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[114/1000] Alexa Solimano @ Latham
+  -> (none) [none] from 0 candidate(s)
+[115/1000] Alexa Berlin @ Latham
+  -> (none) [none] from 1 candidate(s)
+[116/1000] Alexan Stulc @ Latham
+  -> (none) [none] from 0 candidate(s)
+[117/1000] Alexander Benedetti @ Latham
+  -> (none) [none] from 0 candidate(s)
+[118/1000] Alexander Buckeridge-Hocking @ Latham
+  -> (none) [none] from 0 candidate(s)
+[119/1000] Alexander Cohen @ Latham
+  -> (none) [none] from 2 candidate(s)
+[120/1000] Alex Cox @ Latham
+  -> (none) [none] from 5 candidate(s)
+[121/1000] Alexander Farris @ Latham
+  -> (none) [none] from 0 candidate(s)
+[122/1000] Alexander Crosthwaite @ Latham
+  -> (none) [none] from 2 candidate(s)
+[123/1000] Alexander Fedorkov @ Latham
+  -> (none) [none] from 0 candidate(s)
+[124/1000] Alexander Johnson @ Latham
+  -> (none) [none] from 3 candidate(s)
+[125/1000] Alexander Kartyshev @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 125 new rows]
+[126/1000] Alexander Ross @ Latham
+  -> (none) [none] from 3 candidate(s)
+[127/1000] Alexander Law @ Latham
+  -> (none) [none] from 4 candidate(s)
+[128/1000] Alexander Lentz @ Latham
+  -> (none) [none] from 1 candidate(s)
+[129/1000] Alexander Mills @ Latham
+  -> (none) [none] from 0 candidate(s)
+[130/1000] Alexander Nagorny @ Latham
+  -> (none) [none] from 0 candidate(s)
+[131/1000] Alexander Pfeifer @ Latham
+  -> (none) [none] from 0 candidate(s)
+[132/1000] Alexander Traum @ Latham
+  -> (none) [none] from 0 candidate(s)
+[133/1000] Alexandra Cumberland @ Latham
+  -> (none) [none] from 0 candidate(s)
+[134/1000] Alexandra Bigot @ Latham
+  -> (none) [none] from 1 candidate(s)
+[135/1000] Alexandra Gershman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[136/1000] Alexandra Gulino @ Latham
+  -> (none) [none] from 0 candidate(s)
+[137/1000] Alexandra Hagelüken @ Latham
+  -> (none) [none] from 1 candidate(s)
+[138/1000] Alexandra Highsmith @ Latham
+  -> (none) [none] from 0 candidate(s)
+[139/1000] Alexandra Ibrahim @ Latham
+  -> (none) [none] from 0 candidate(s)
+[140/1000] Alexandra Lisner @ Latham
+  -> (none) [none] from 0 candidate(s)
+[141/1000] Alex Kelly @ Latham
+  -> (none) [none] from 9 candidate(s)
+[142/1000] Alexandra Mironoff @ Latham
+  -> (none) [none] from 0 candidate(s)
+[143/1000] Alexandra Samsonova @ Latham
+  -> (none) [none] from 0 candidate(s)
+[144/1000] Alexandra Dine @ Latham
+  -> (none) [none] from 0 candidate(s)
+[145/1000] Alexandra Doren @ Latham
+  -> (none) [none] from 0 candidate(s)
+[146/1000] Alexandra McArthur @ Latham
+  -> (none) [none] from 0 candidate(s)
+[147/1000] Alexandra Zablocki @ Latham
+  -> (none) [none] from 0 candidate(s)
+[148/1000] Alexandre Puysegur @ Latham
+  -> (none) [none] from 3 candidate(s)
+[149/1000] Alexis Downe @ Latham
+  -> (none) [none] from 0 candidate(s)
+[150/1000] Lexi Ana @ Latham
+  -> (none) [none] from 4 candidate(s)
+  [saved 150 new rows]
+[151/1000] Alexis Godfrey @ Latham
+  -> (none) [none] from 0 candidate(s)
+[152/1000] Ali Almasaabi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[153/1000] Alfred Xue @ Latham
+  -> (none) [none] from 1 candidate(s)
+[154/1000] Ali Beidoun @ Latham
+  -> (none) [none] from 0 candidate(s)
+[155/1000] Alexandra Kelly @ Latham
+  -> (none) [none] from 2 candidate(s)
+[156/1000] Alice Bradshaw @ Latham
+  -> (none) [none] from 1 candidate(s)
+[157/1000] Alice Fisher @ Latham
+  -> @alicefisherSF [last-match] from 5 candidate(s)
+[158/1000] Alice Drayton @ Latham
+  -> (none) [none] from 1 candidate(s)
+[159/1000] Alice Maresi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[160/1000] Alice Noguier @ Latham
+  -> (none) [none] from 0 candidate(s)
+[161/1000] Alice Parker @ Latham
+  -> (none) [none] from 5 candidate(s)
+[162/1000] Aliénor Estrade @ Latham
+  -> (none) [none] from 0 candidate(s)
+[163/1000] Alicia Jovais @ Latham
+  -> (none) [none] from 0 candidate(s)
+[164/1000] Alisa Hand @ Latham
+  -> (none) [none] from 0 candidate(s)
+[165/1000] Alisha Nguyen @ Latham
+  -> (none) [none] from 0 candidate(s)
+[166/1000] Alison Haggerty @ Latham
+  -> (none) [none] from 1 candidate(s)
+[167/1000] Alison Korman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[168/1000] Allen Wang @ Latham
+  -> (none) [none] from 2 candidate(s)
+[169/1000] Alison Vitello @ Latham
+  -> (none) [none] from 0 candidate(s)
+[170/1000] Allen Klein @ Latham
+  -> @allenklein96 [last-match] from 5 candidate(s)
+[171/1000] Allen Gardner @ Latham
+  -> (none) [none] from 1 candidate(s)
+[172/1000] Alli Stillman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[173/1000] Alexandra Gersdorf @ Latham
+  -> (none) [none] from 0 candidate(s)
+[174/1000] Allison Esquen-Roca @ Latham
+  -> (none) [none] from 0 candidate(s)
+[175/1000] Allison Blanco @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 175 new rows]
+[176/1000] Allison Harms @ Latham
+  -> (none) [none] from 0 candidate(s)
+[177/1000] Alora Fleenary @ Latham
+  -> (none) [none] from 0 candidate(s)
+[178/1000] Allie O'Hara @ Latham
+  -> (none) [none] from 0 candidate(s)
+[179/1000] Alvaro Usatorre @ Latham
+  -> (none) [none] from 2 candidate(s)
+[180/1000] Alyssa Dolan @ Latham
+  -> (none) [none] from 1 candidate(s)
+[181/1000] Alyssa Galinsky @ Latham
+  -> (none) [none] from 1 candidate(s)
+[182/1000] Amanda Fortuna @ Latham
+  -> @fortuna_a [last-match] from 2 candidate(s)
+[183/1000] Amanda Reeves @ Latham
+  -> @amanda_reeves86 [last-match] from 3 candidate(s)
+[184/1000] Amandine Torikian-Tomassian @ Latham
+  -> (none) [none] from 0 candidate(s)
+[185/1000] Amber Banks @ Latham
+  -> (none) [none] from 2 candidate(s)
+[186/1000] Amber Franklin @ Latham
+  -> (none) [none] from 0 candidate(s)
+[187/1000] Amelia Raether @ Latham
+  -> (none) [none] from 0 candidate(s)
+[188/1000] Amber Tope @ Latham
+  -> (none) [none] from 0 candidate(s)
+[189/1000] Amishi Magdani @ Latham
+  -> (none) [none] from 0 candidate(s)
+[190/1000] Amit Makker @ Latham
+  -> @amitmakker77 [last-match] from 1 candidate(s)
+[191/1000] Amulya Vadapalli @ Latham
+  -> (none) [none] from 1 candidate(s)
+[192/1000] Amy Beckingham @ Latham
+  -> (none) [none] from 0 candidate(s)
+[193/1000] Amy Rigdon @ Latham
+  -> (none) [none] from 1 candidate(s)
+[194/1000] Amy Quartarolo @ Latham
+  -> (none) [none] from 1 candidate(s)
+[195/1000] Amy Simmons @ Latham
+  -> (none) [none] from 1 candidate(s)
+[196/1000] Amy Smyth @ Latham
+  -> (none) [none] from 0 candidate(s)
+[197/1000] Amy Speros @ Latham
+  -> (none) [none] from 0 candidate(s)
+[198/1000] Amy Watkins @ Latham
+  -> (none) [none] from 4 candidate(s)
+[199/1000] Amy Tosi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[200/1000] Amy Hargreaves @ Latham
+  -> (none) [none] from 2 candidate(s)
+  [saved 200 new rows]
+[201/1000] Ana Cárdenas @ Latham
+  -> (none) [none] from 0 candidate(s)
+[202/1000] Ana Ayon @ Latham
+  -> (none) [none] from 0 candidate(s)
+[203/1000] Ana O'Brien @ Latham
+  -> (none) [none] from 0 candidate(s)
+[204/1000] Analisa Dillingham @ Latham
+  -> (none) [none] from 0 candidate(s)
+[205/1000] Ananya Hindupur @ Latham
+  -> (none) [none] from 0 candidate(s)
+[206/1000] Anca Moldovan @ Latham
+  -> (none) [none] from 0 candidate(s)
+[207/1000] Andrea Chin @ Latham
+  -> (none) [none] from 1 candidate(s)
+[208/1000] Andra-Cristina Tihauan @ Latham
+  -> @AndraTihauan [last-match] from 1 candidate(s)
+[209/1000] Andrea Herman @ Latham
+  -> (none) [none] from 1 candidate(s)
+[210/1000] Andrea Keller @ Latham
+  -> (none) [none] from 2 candidate(s)
+[211/1000] Andrea Monks @ Latham
+  -> (none) [none] from 1 candidate(s)
+[212/1000] Andrea Schwartzman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[213/1000] Andrea Ramezan-Jackson @ Latham
+  -> (none) [none] from 1 candidate(s)
+[214/1000] Andrea Stincardini @ Latham
+  -> (none) [none] from 2 candidate(s)
+[215/1000] Andreas Diem @ Latham
+  -> (none) [none] from 0 candidate(s)
+[216/1000] Andreas Lönner @ Latham
+  -> (none) [none] from 0 candidate(s)
+[217/1000] Andreas Weitbrecht @ Latham
+  -> (none) [none] from 0 candidate(s)
+[218/1000] Andrew Abokhair @ Latham
+  -> (none) [none] from 0 candidate(s)
+[219/1000] Andrew Baker @ Latham
+  -> (none) [none] from 11 candidate(s)
+[220/1000] Andrew Angel @ Latham
+  -> (none) [none] from 0 candidate(s)
+[221/1000] Andrew Bishop @ Latham
+  -> @andrewbishoplaw [last-match] from 8 candidate(s)
+[222/1000] Andrew Blumenthal @ Latham
+  -> (none) [none] from 1 candidate(s)
+[223/1000] Andrew Bentz @ Latham
+  -> (none) [none] from 0 candidate(s)
+[224/1000] Andrew Clark @ Latham
+  -> @a_andrew_clark [last-match] from 7 candidate(s)
+[225/1000] Andrew Clubok @ Latham
+  -> (none) [none] from 1 candidate(s)
+  [saved 225 new rows]
+[226/1000] Drew Diachenko @ Latham
+  -> (none) [none] from 0 candidate(s)
+[227/1000] Andrew DiMatteo @ Latham
+  -> (none) [none] from 0 candidate(s)
+[228/1000] Andrew Elken @ Latham
+  -> (none) [none] from 2 candidate(s)
+[229/1000] Andrew Faye @ Latham
+  -> (none) [none] from 0 candidate(s)
+[230/1000] Andrew Gass @ Latham
+  -> (none) [none] from 1 candidate(s)
+[231/1000] Andrew Galdes @ Latham
+  -> (none) [none] from 0 candidate(s)
+[232/1000] Andrew Gray @ Latham
+  -> @andrewgray74 [last-match] from 9 candidate(s)
+[233/1000] Andrew Lee @ Latham
+  -> @ndrewlee [last-match] from 5 candidate(s)
+[234/1000] G. Lundberg @ Latham
+  -> (none) [none] from 0 candidate(s)
+[235/1000] Andrew Messer @ Latham
+  -> (none) [none] from 0 candidate(s)
+[236/1000] Andrew Miller @ Latham
+  -> @AndrewMillerSSC [last-match] from 13 candidate(s)
+[237/1000] Andrew Moosmann @ Latham
+  -> (none) [none] from 0 candidate(s)
+[238/1000] Andrew Moyle @ Latham
+  -> (none) [none] from 2 candidate(s)
+[239/1000] Andrew Prins @ Latham
+  -> (none) [none] from 0 candidate(s)
+[240/1000] Andrew Rutsky @ Latham
+  -> (none) [none] from 0 candidate(s)
+[241/1000] Andrew Sorkin @ Latham
+  -> (none) [none] from 2 candidate(s)
+[242/1000] Andrew Taggart @ Latham
+  -> (none) [none] from 0 candidate(s)
+[243/1000] Andrew Yau @ Latham
+  -> (none) [none] from 0 candidate(s)
+[244/1000] Angela Walker @ Latham
+  -> @Angiewalker1528 [last-match] from 1 candidate(s)
+[245/1000] Angela LaVigne @ Latham
+  -> (none) [none] from 0 candidate(s)
+[246/1000] Angus Baird @ Latham
+  -> (none) [none] from 0 candidate(s)
+[247/1000] Ann Buckingham @ Latham
+  -> (none) [none] from 1 candidate(s)
+[248/1000] Anna Biegelsen @ Latham
+  -> (none) [none] from 0 candidate(s)
+[249/1000] Anna Ackerveken @ Latham
+  -> (none) [none] from 0 candidate(s)
+[250/1000] Anna Dawson @ Latham
+  -> @anna_lm_dawson [last-match] from 1 candidate(s)
+  [saved 250 new rows]
+[251/1000] Anna Delahey @ Latham
+  -> (none) [none] from 0 candidate(s)
+[252/1000] Anna Henke @ Latham
+  -> (none) [none] from 0 candidate(s)
+[253/1000] Anna James @ Latham
+  -> (none) [none] from 2 candidate(s)
+[254/1000] Anna Kullmann @ Latham
+  -> (none) [none] from 0 candidate(s)
+[255/1000] Anna LeBleu @ Latham
+  -> (none) [none] from 0 candidate(s)
+[256/1000] Anna-Maria Kuckerz @ Latham
+  -> (none) [none] from 0 candidate(s)
+[257/1000] Anna Ngo @ Latham
+  -> (none) [none] from 0 candidate(s)
+[258/1000] Anna Rienhardt @ Latham
+  -> (none) [none] from 1 candidate(s)
+[259/1000] Anna Rathbun @ Latham
+  -> (none) [none] from 2 candidate(s)
+[260/1000] Annabel Kupke @ Latham
+  -> (none) [none] from 3 candidate(s)
+[261/1000] Anne Bracaglia @ Latham
+  -> (none) [none] from 0 candidate(s)
+[262/1000] Anne-Claire Théry @ Latham
+  -> (none) [none] from 0 candidate(s)
+[263/1000] Anne Löhner @ Latham
+  -> (none) [none] from 0 candidate(s)
+[264/1000] Anne Mainwaring @ Latham
+  -> (none) [none] from 0 candidate(s)
+[265/1000] Anne Malinee @ Latham
+  -> (none) [none] from 0 candidate(s)
+[266/1000] Anne Robinson @ Latham
+  -> (none) [none] from 5 candidate(s)
+[267/1000] Annemarie Reilly @ Latham
+  -> (none) [none] from 0 candidate(s)
+[268/1000] Annelise Karreman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[269/1000] Annette Sciallo @ Latham
+  -> (none) [none] from 0 candidate(s)
+[270/1000] Annie Birch @ Latham
+  -> (none) [none] from 0 candidate(s)
+[271/1000] Antanas Grimalauskas @ Latham
+  -> (none) [none] from 0 candidate(s)
+[272/1000] Anthemis Economou @ Latham
+  -> (none) [none] from 1 candidate(s)
+[273/1000] Anthony Gostanian @ Latham
+  -> (none) [none] from 1 candidate(s)
+[274/1000] Anthony Klein @ Latham
+  -> (none) [none] from 0 candidate(s)
+[275/1000] Anthony Liu @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 275 new rows]
+[276/1000] Anthony Richmond @ Latham
+  -> (none) [none] from 2 candidate(s)
+[277/1000] Anthony Ramirez @ Latham
+  -> @anthonytrump16 [first-match] from 1 candidate(s)
+[278/1000] P. Sammi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[279/1000] Antongiulio Scialpi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[280/1000] Antonina Semyachkova @ Latham
+  -> (none) [none] from 0 candidate(s)
+[281/1000] Antonio Coletti @ Latham
+  -> (none) [none] from 1 candidate(s)
+[282/1000] Antonio Pino @ Latham
+  -> (none) [none] from 0 candidate(s)
+[283/1000] Anupama Yerramalli @ Latham
+  -> (none) [none] from 1 candidate(s)
+[284/1000] Aoife McCabe @ Latham
+  -> (none) [none] from 1 candidate(s)
+[285/1000] Arash Baghai @ Latham
+  -> (none) [none] from 0 candidate(s)
+[286/1000] Arash Lotfi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[287/1000] Ariel Gershoig @ Latham
+  -> (none) [none] from 0 candidate(s)
+[288/1000] Ariel Robbins-Rothman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[289/1000] Ariel Woldar @ Latham
+  -> (none) [none] from 0 candidate(s)
+[290/1000] Arielle Schechtman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[291/1000] Arielle Singh @ Latham
+  -> (none) [none] from 1 candidate(s)
+[292/1000] Arlene Chow @ Latham
+  -> (none) [none] from 0 candidate(s)
+[293/1000] Armaan Bhimani @ Latham
+  -> (none) [none] from 0 candidate(s)
+[294/1000] Aron Potash @ Latham
+  -> (none) [none] from 0 candidate(s)
+[295/1000] Arthur Foerster @ Latham
+  -> (none) [none] from 0 candidate(s)
+[296/1000] Arthur Long @ Latham
+  -> (none) [none] from 0 candidate(s)
+[297/1000] Arun Mohan @ Latham
+  -> @ArunMohanTripu1 [last-match] from 1 candidate(s)
+[298/1000] Aryeh Zuber @ Latham
+  -> @AryehZuber [last-match] from 1 candidate(s)
+[299/1000] Ashley Pappenfus @ Latham
+  -> (none) [none] from 0 candidate(s)
+[300/1000] Ashley Bauer @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 300 new rows]
+[301/1000] Ashley Campfield @ Latham
+  -> (none) [none] from 0 candidate(s)
+[302/1000] Ashley Finger @ Latham
+  -> (none) [none] from 0 candidate(s)
+[303/1000] Ashley Flor @ Latham
+  -> (none) [none] from 0 candidate(s)
+[304/1000] Ashley Fry @ Latham
+  -> (none) [none] from 1 candidate(s)
+[305/1000] Ashley Gebicke @ Latham
+  -> (none) [none] from 0 candidate(s)
+[306/1000] Ashley Lee @ Latham
+  -> @ashleyleepsi [last-match] from 7 candidate(s)
+[307/1000] Ashley Nguyen @ Latham
+  -> (none) [none] from 1 candidate(s)
+[308/1000] Ashley Robson @ Latham
+  -> (none) [none] from 0 candidate(s)
+[309/1000] Ashley Rose @ Latham
+  -> @ashleyroseyo [last-match] from 3 candidate(s)
+[310/1000] Ashley Wagner @ Latham
+  -> (none) [none] from 5 candidate(s)
+[311/1000] Ashlyn Royall @ Latham
+  -> (none) [none] from 0 candidate(s)
+[312/1000] Asia Cadet @ Latham
+  -> (none) [none] from 0 candidate(s)
+[313/1000] Aster Lin @ Latham
+  -> (none) [none] from 0 candidate(s)
+[314/1000] Aubrey Jr. @ Latham
+  -> (none) [none] from 0 candidate(s)
+[315/1000] Aurélien Lorenzi @ Latham
+  -> (none) [none] from 0 candidate(s)
+[316/1000] Aurélie Buchinet @ Latham
+  -> (none) [none] from 0 candidate(s)
+[317/1000] Austin Anderson @ Latham
+  -> (none) [none] from 6 candidate(s)
+[318/1000] Austin Ozawa @ Latham
+  -> (none) [none] from 1 candidate(s)
+[319/1000] Avery Borreliz @ Latham
+  -> (none) [none] from 0 candidate(s)
+[320/1000] Ava Desmond @ Latham
+  -> (none) [none] from 0 candidate(s)
+[321/1000] Axelle Aubry @ Latham
+  -> (none) [none] from 0 candidate(s)
+[322/1000] Axel Schiemann @ Latham
+  -> (none) [none] from 0 candidate(s)
+[323/1000] Aya AlHumaid @ Latham
+  -> (none) [none] from 0 candidate(s)
+[324/1000] Aymeric Derrien-Akagawa @ Latham
+  -> (none) [none] from 0 candidate(s)
+[325/1000] Aymerick Fradin @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 325 new rows]
+[326/1000] Azzam Chaudhry @ Latham
+  -> (none) [none] from 0 candidate(s)
+[327/1000] B. Watson @ Latham
+  -> @abwatson13 [last-match] from 6 candidate(s)
+[328/1000] Barry Bryer @ Latham
+  -> (none) [none] from 0 candidate(s)
+[329/1000] Barrie VanBrackle @ Latham
+  -> (none) [none] from 1 candidate(s)
+[330/1000] Barry Sabin @ Latham
+  -> (none) [none] from 0 candidate(s)
+[331/1000] Barry Sanders @ Latham
+  -> (none) [none] from 11 candidate(s)
+[332/1000] Basil Zotiades @ Latham
+  -> (none) [none] from 0 candidate(s)
+[333/1000] Barton Clark @ Latham
+  -> (none) [none] from 0 candidate(s)
+[334/1000] Basil Al-Jafari @ Latham
+  -> (none) [none] from 1 candidate(s)
+[335/1000] Beatrice Leung @ Latham
+  -> (none) [none] from 0 candidate(s)
+[336/1000] Beatrice Lo @ Latham
+  -> (none) [none] from 0 candidate(s)
+[337/1000] Becky Critchley @ Latham
+  -> (none) [none] from 0 candidate(s)
+[338/1000] Belinda Lee @ Latham
+  -> @BelindaLeeDavi3 [last-match] from 4 candidate(s)
+[339/1000] Ben Bouwman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[340/1000] Ben Kaplan @ Latham
+  -> @bkaplan4 [last-match] from 8 candidate(s)
+[341/1000] Ben Leigh @ Latham
+  -> (none) [none] from 0 candidate(s)
+[342/1000] Benedict Bussmann @ Latham
+  -> (none) [none] from 0 candidate(s)
+[343/1000] Ben Winnett @ Latham
+  -> (none) [none] from 0 candidate(s)
+[344/1000] Benjamin Berman @ Latham
+  -> @Ben_Berman [last-match] from 1 candidate(s)
+[345/1000] Benjamin Carale @ Latham
+  -> (none) [none] from 1 candidate(s)
+[346/1000] Benjamin Feiner @ Latham
+  -> (none) [none] from 0 candidate(s)
+[347/1000] Benjamin Cohen @ Latham
+  -> (none) [none] from 6 candidate(s)
+[348/1000] Benjamin Han @ Latham
+  -> (none) [none] from 1 candidate(s)
+[349/1000] Benjamin Hoekstra @ Latham
+  -> (none) [none] from 0 candidate(s)
+[350/1000] Benjamin Lee @ Latham
+  -> @BenjiTLee [last-match] from 4 candidate(s)
+  [saved 350 new rows]
+[351/1000] Benjamin Naftalis @ Latham
+  -> (none) [none] from 3 candidate(s)
+[352/1000] Benjamin Rosemergy @ Latham
+  -> (none) [none] from 0 candidate(s)
+[353/1000] Benjamin Potter @ Latham
+  -> (none) [none] from 0 candidate(s)
+[354/1000] Benjamin Stern @ Latham
+  -> (none) [none] from 1 candidate(s)
+[355/1000] Ben Russell @ Latham
+  -> (none) [none] from 2 candidate(s)
+[356/1000] Benjamin Gibson @ Latham
+  -> (none) [none] from 0 candidate(s)
+[357/1000] Benjamin Su @ Latham
+  -> (none) [none] from 0 candidate(s)
+[358/1000] Bernard Nelson @ Latham
+  -> (none) [none] from 1 candidate(s)
+[359/1000] Beth Beaury @ Latham
+  -> (none) [none] from 0 candidate(s)
+[360/1000] Bethany Douglas @ Latham
+  -> (none) [none] from 0 candidate(s)
+[361/1000] Elizabeth Marks @ Latham
+  -> (none) [none] from 0 candidate(s)
+[362/1000] Betty Huber @ Latham
+  -> (none) [none] from 1 candidate(s)
+[363/1000] Betty Pang @ Latham
+  -> (none) [none] from 0 candidate(s)
+[364/1000] Bianca Lee @ Latham
+  -> @biancalee06 [last-match] from 2 candidate(s)
+[365/1000] Blair Anthony @ Latham
+  -> (none) [none] from 0 candidate(s)
+[366/1000] BJ Trach @ Latham
+  -> (none) [none] from 2 candidate(s)
+[367/1000] Blair Connelly @ Latham
+  -> (none) [none] from 0 candidate(s)
+[368/1000] Blake Clevenger @ Latham
+  -> (none) [none] from 0 candidate(s)
+[369/1000] Blaise Olympio @ Latham
+  -> (none) [none] from 0 candidate(s)
+[370/1000] Blake Davis @ Latham
+  -> @Blake_S_Davis [last-match] from 3 candidate(s)
+[371/1000] Blake Denton @ Latham
+  -> (none) [none] from 1 candidate(s)
+[372/1000] Blanca Castro @ Latham
+  -> (none) [none] from 3 candidate(s)
+[373/1000] Blake Stafford @ Latham
+  -> (none) [none] from 0 candidate(s)
+[374/1000] Bobby Kolb @ Latham
+  -> (none) [none] from 0 candidate(s)
+[375/1000] Bob Steinberg @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 375 new rows]
+[376/1000] Boin Cheong @ Latham
+  -> (none) [none] from 0 candidate(s)
+[377/1000] Brad Guest @ Latham
+  -> (none) [none] from 0 candidate(s)
+[378/1000] Brad Kotler @ Latham
+  -> (none) [none] from 0 candidate(s)
+[379/1000] Bradley Baglien @ Latham
+  -> (none) [none] from 0 candidate(s)
+[380/1000] Bradd Williamson @ Latham
+  -> (none) [none] from 1 candidate(s)
+[381/1000] Bradley Helms @ Latham
+  -> (none) [none] from 0 candidate(s)
+[382/1000] Bradley Faris @ Latham
+  -> (none) [none] from 2 candidate(s)
+[383/1000] Brandon Anderson @ Latham
+  -> (none) [none] from 6 candidate(s)
+[384/1000] Bradley Puffenbarger @ Latham
+  -> (none) [none] from 0 candidate(s)
+[385/1000] Brandon Kerns @ Latham
+  -> (none) [none] from 0 candidate(s)
+[386/1000] Brendan McShane @ Latham
+  -> (none) [none] from 0 candidate(s)
+[387/1000] Braydon Jones @ Latham
+  -> (none) [none] from 0 candidate(s)
+[388/1000] Brent Epstein @ Latham
+  -> (none) [none] from 1 candidate(s)
+[389/1000] Brent Murphy @ Latham
+  -> (none) [none] from 0 candidate(s)
+[390/1000] Brett Carr @ Latham
+  -> (none) [none] from 2 candidate(s)
+[391/1000] Brett Cassidy @ Latham
+  -> (none) [none] from 1 candidate(s)
+[392/1000] Brett Rosenblatt @ Latham
+  -> (none) [none] from 1 candidate(s)
+[393/1000] Brett Sandford @ Latham
+  -> (none) [none] from 0 candidate(s)
+[394/1000] Brett Shandler @ Latham
+  -> (none) [none] from 0 candidate(s)
+[395/1000] Brian Baloun @ Latham
+  -> (none) [none] from 1 candidate(s)
+[396/1000] Brian Duff @ Latham
+  -> (none) [none] from 1 candidate(s)
+[397/1000] Brian Fischer @ Latham
+  -> (none) [none] from 3 candidate(s)
+[398/1000] Brian Goodell @ Latham
+  -> (none) [none] from 0 candidate(s)
+[399/1000] Brian Hintze @ Latham
+  -> (none) [none] from 0 candidate(s)
+[400/1000] Brian Herskowitz @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 400 new rows]
+[401/1000] Brian Kowalski @ Latham
+  -> (none) [none] from 0 candidate(s)
+[402/1000] Brian Mangino @ Latham
+  -> (none) [none] from 1 candidate(s)
+[403/1000] Brian McCall @ Latham
+  -> (none) [none] from 1 candidate(s)
+[404/1000] Brian McManus @ Latham
+  -> @bcmcmanus [last-match] from 1 candidate(s)
+[405/1000] Brian Meenagh @ Latham
+  -> (none) [none] from 3 candidate(s)
+[406/1000] Brian Miller @ Latham
+  -> @Brian_M_Miller [last-match] from 8 candidate(s)
+[407/1000] Brian Patterson @ Latham
+  -> @BrianSPatterson [last-match] from 4 candidate(s)
+[408/1000] Brian Umanoff @ Latham
+  -> (none) [none] from 1 candidate(s)
+[409/1000] Brian Wolgast @ Latham
+  -> (none) [none] from 0 candidate(s)
+[410/1000] Brian Cartwright @ Latham
+  -> (none) [none] from 2 candidate(s)
+[411/1000] Brian Rock @ Latham
+  -> (none) [none] from 0 candidate(s)
+[412/1000] Brianna Oller @ Latham
+  -> (none) [none] from 1 candidate(s)
+[413/1000] Brian Smith @ Latham
+  -> (none) [none] from 10 candidate(s)
+[414/1000] Britt Lovejoy @ Latham
+  -> (none) [none] from 0 candidate(s)
+[415/1000] Brittany Record @ Latham
+  -> (none) [none] from 1 candidate(s)
+[416/1000] Brittany Ruiz @ Latham
+  -> (none) [none] from 1 candidate(s)
+[417/1000] Brock Jones @ Latham
+  -> (none) [none] from 2 candidate(s)
+[418/1000] Brook Roberts @ Latham
+  -> (none) [none] from 0 candidate(s)
+[419/1000] Bruce Bell @ Latham
+  -> @BruceBell1313 [last-match] from 3 candidate(s)
+[420/1000] Brooke Padgett @ Latham
+  -> (none) [none] from 1 candidate(s)
+[421/1000] Bruce Herzog @ Latham
+  -> (none) [none] from 0 candidate(s)
+[422/1000] Bruce Johnson @ Latham
+  -> @brucejohnson9 [last-match] from 6 candidate(s)
+[423/1000] Bruce Prager @ Latham
+  -> (none) [none] from 0 candidate(s)
+[424/1000] Bruce Shepherd @ Latham
+  -> (none) [none] from 1 candidate(s)
+[425/1000] Bruce Tester @ Latham
+  -> (none) [none] from 0 candidate(s)
+  [saved 425 new rows]
+[426/1000] Bruce Howard @ Latham
+  -> (none) [none] from 3 candidate(s)
+[427/1000] Bruce Lederman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[428/1000] Bruna Cardante @ Latham
+  -> (none) [none] from 0 candidate(s)
+[429/1000] Bryant Edwards @ Latham
+  -> (none) [none] from 0 candidate(s)
+[430/1000] Bryan Monson @ Latham
+  -> (none) [none] from 0 candidate(s)
+[431/1000] Bryant Lee @ Latham
+  -> (none) [none] from 0 candidate(s)
+[432/1000] Bryce McCarthy @ Latham
+  -> (none) [none] from 0 candidate(s)
+[433/1000] Burc Hesse @ Latham
+  -> (none) [none] from 1 candidate(s)
+[434/1000] Bryce Groce @ Latham
+  -> (none) [none] from 0 candidate(s)
+[435/1000] Cáit O'Neill @ Latham
+  -> (none) [none] from 1 candidate(s)
+[436/1000] Caitlin Feeney @ Latham
+  -> (none) [none] from 0 candidate(s)
+[437/1000] Caitlin Fitzpatrick @ Latham
+  -> (none) [none] from 0 candidate(s)
+[438/1000] Caitlin Nguyen @ Latham
+  -> (none) [none] from 0 candidate(s)
+[439/1000] Caitlin Dahl @ Latham
+  -> (none) [none] from 0 candidate(s)
+[440/1000] Caitlyn Brock @ Latham
+  -> (none) [none] from 1 candidate(s)
+[441/1000] Caitlyn Fiebrich @ Latham
+  -> (none) [none] from 0 candidate(s)
+[442/1000] Calum Docherty @ Latham
+  -> (none) [none] from 1 candidate(s)
+[443/1000] Calvin Ng @ Latham
+  -> (none) [none] from 1 candidate(s)
+[444/1000] Cameron Jones @ Latham
+  -> (none) [none] from 2 candidate(s)
+[445/1000] Cameron Lyons @ Latham
+  -> (none) [none] from 1 candidate(s)
+[446/1000] Camille Dorval @ Latham
+  -> (none) [none] from 0 candidate(s)
+[447/1000] Carla Palma @ Latham
+  -> (none) [none] from 0 candidate(s)
+[448/1000] Carla-Sophie Imperadeiro @ Latham
+  -> (none) [none] from 1 candidate(s)
+[449/1000] Carles Mosso @ Latham
+  -> (none) [none] from 5 candidate(s)
+[450/1000] Carlos Ardila @ Latham
+  -> (none) [none] from 1 candidate(s)
+  [saved 450 new rows]
+[451/1000] Carlos Alvarez @ Latham
+  -> (none) [none] from 10 candidate(s)
+[452/1000] Carlos Betoret @ Latham
+  -> (none) [none] from 1 candidate(s)
+[453/1000] Carlos Ibarguengoitia @ Latham
+  -> (none) [none] from 0 candidate(s)
+[454/1000] Carly Grimes @ Latham
+  -> (none) [none] from 0 candidate(s)
+[455/1000] Carmen Alonso @ Latham
+  -> (none) [none] from 1 candidate(s)
+[456/1000] Carmen Crossley @ Latham
+  -> (none) [none] from 0 candidate(s)
+[457/1000] Carolina Gori @ Latham
+  -> (none) [none] from 0 candidate(s)
+[458/1000] Carmen Esteban @ Latham
+  -> (none) [none] from 0 candidate(s)
+[459/1000] Caroline Clarke @ Latham
+  -> @caroclarke6 [last-match] from 3 candidate(s)
+[460/1000] Caroline Hughes @ Latham
+  -> @DrHughesCarolin [last-match] from 4 candidate(s)
+[461/1000] Caroline Hill @ Latham
+  -> @chillmedia [last-match] from 10 candidate(s)
+[462/1000] Caroline Marshall @ Latham
+  -> (none) [none] from 0 candidate(s)
+[463/1000] Caroline Phillips @ Latham
+  -> @CarolinePhil [first-match] from 6 candidate(s)
+[464/1000] Caroline Omotayo @ Latham
+  -> (none) [none] from 0 candidate(s)
+[465/1000] Caroline Reckler @ Latham
+  -> (none) [none] from 0 candidate(s)
+[466/1000] Caroline Lammon @ Latham
+  -> (none) [none] from 3 candidate(s)
+[467/1000] Caroline Silverstein @ Latham
+  -> (none) [none] from 0 candidate(s)
+[468/1000] Caroline Taylor @ Latham
+  -> (none) [none] from 4 candidate(s)
+[469/1000] Carolyne Hathaway @ Latham
+  -> (none) [none] from 0 candidate(s)
+[470/1000] Carsten Loll @ Latham
+  -> (none) [none] from 0 candidate(s)
+[471/1000] Carrie Girgenti @ Latham
+  -> (none) [none] from 0 candidate(s)
+[472/1000] Cary Hyden @ Latham
+  -> (none) [none] from 0 candidate(s)
+[473/1000] Cary Perlman @ Latham
+  -> (none) [none] from 0 candidate(s)
+[474/1000] Casey Kirk @ Latham
+  -> (none) [none] from 1 candidate(s)
+[475/1000] Cassie Andry @ Latham
+  -> (none) [none] from 1 candidate(s)
+  [saved 475 new rows]
+[476/1000] Catherine Lee @ Latham
+  -> @CatherineLeeIM [last-match] from 4 candidate(s)
+[477/1000] Catherine Fellows @ Latham
+  -> (none) [none] from 0 candidate(s)
+[478/1000] M. Ozdogan @ Latham
+  -> (none) [none] from 0 candidate(s)
+[479/1000] Catherine Palmer @ Latham
+  -> @catherpalmer [last-match] from 3 candidate(s)
+[480/1000] Catherine Rizzoni @ Latham
+  -> (none) [none] from 0 candidate(s)
+[481/1000] Catherine Lynch @ Latham
+  -> (none) [none] from 1 candidate(s)
+[482/1000] Catherine Willis @ Latham
+  -> (none) [none] from 0 candidate(s)
+[483/1000] Catherine Yao @ Latham
+  -> @CatherineYao13 [last-match] from 1 candidate(s)
+[484/1000] Catherine Young @ Latham
+  -> @sassycatherine [first-match] from 1 candidate(s)
+[485/1000] Cathy Birkeland @ Latham
+  -> (none) [none] from 1 candidate(s)
+[486/1000] Catriela Cohen @ Latham
+  -> (none) [none] from 0 candidate(s)
+[487/1000] Catie English @ Latham
+  -> (none) [none] from 0 candidate(s)
+[488/1000] Celeste Hamre @ Latham
+  -> (none) [none] from 0 candidate(s)
+[489/1000] Cecilia Peniza @ Latham
+  -> (none) [none] from 0 candidate(s)
+[490/1000] Cesar Leyva @ Latham
+  -> (none) [none] from 0 candidate(s)
+[491/1000] Cesare Milani @ Latham
+  -> (none) [none] from 0 candidate(s)
+[492/1000] Chad Jennings @ Latham
+  -> (none) [none] from 1 candidate(s)
+[493/1000] Chaarushena Deb @ Latham
+  -> (none) [none] from 0 candidate(s)
+[494/1000] Chad Leiper @ Latham
+  -> (none) [none] from 0 candidate(s)
+[495/1000] Chad Rolston @ Latham
+  -> (none) [none] from 0 candidate(s)
+[496/1000] Chaminade Lam @ Latham
+  -> (none) [none] from 0 candidate(s)
+[497/1000] Chandler Howell @ Latham
+  -> @chandlerhowell_ [last-match] from 1 candidate(s)
+[498/1000] Chandler Johnson @ Latham
+  -> (none) [none] from 0 candidate(s)
+[499/1000] Charles-Antoine Guelluy @ Latham
+  -> (none) [none] from 0 candidate(s)
+[500/1000] Charles Carpenter @ Latham
+  -> (none) [none] from 4 candidate(s)
+  [saved 500 new rows]
+[501/1000] Charles Armstrong @ Latham
+  -> (none) [none] from 1 candidate(s)
+[502/1000] Charles Claypoole @ Latham
+  -> (none) [none] from 0 candidate(s)
+[503/1000] Charles McGrath @ Latham
+  -> (none) [none] from 0 candidate(s)
+[504/1000] Charles Hoyng @ Latham
+  -> (none) [none] from 0 candidate(s)
+[505/1000] Charles Sanders @ Latham
+  -> (none) [none] from 3 candidate(s)
+[506/1000] Charles Ruck @ Latham
+  -> (none) [none] from 3 candidate(s)
+[507/1000] Charles Nathan @ Latham
+  -> (none) [none] from 3 candidate(s)
+[508/1000] Charlotte Collins @ Latham
+  -> (none) [none] from 0 candidate(s)
+[509/1000] Charlotte Hawkins @ Latham
+  -> (none) [none] from 6 candidate(s)
+[510/1000] Charlotte Guerin @ Latham
+  -> (none) [none] from 0 candidate(s)
+[511/1000] Charlotte Hoggarth @ Latham
+  -> (none) [none] from 0 candidate(s)
+[512/1000] Charlotte Yeung @ Latham
+  -> (none) [none] from 0 candidate(s)
+[513/1000] Chelsea Carlson @ Latham
+  -> (none) [none] from 0 candidate(s)
+[514/1000] Cher Chin @ Latham
+  -> @jameschin110 [last-match] from 4 candidate(s)
+[515/1000] Chen Tang @ Latham
+  -> (none) [none] from 0 candidate(s)
+[516/1000] Cherine Teh @ Latham
+  -> (none) [none] from 0 candidate(s)
+[517/1000] Cheryl Coe @ Latham
+  -> (none) [none] from 1 candidate(s)
+[518/1000] Cherish Drain @ Latham
+  -> (none) [none] from 1 candidate(s)
+[519/1000] Cheryl Yviquel @ Latham
+  -> (none) [none] from 0 candidate(s)
+[520/1000] Cheston Larson @ Latham
+  -> (none) [none] from 1 candidate(s)
+[521/1000] Chiara Coppotelli @ Latham
+  -> (none) [none] from 0 candidate(s)
+[522/1000] Chiara Stanzione @ Latham
+  -> (none) [none] from 0 candidate(s)
+[523/1000] Chirag Dedania @ Latham
+  -> (none) [none] from 0 candidate(s)
+[524/1000] Chloe Francis @ Latham
+Wrote 523 new rows to attorney_x_handles.xlsx (total now: 54090)

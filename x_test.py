@@ -51,7 +51,7 @@ BACKOFF_MAX_RETRIES = 4
 LONG_PAUSE = 60
 BLOCK_STREAK_THRESHOLD = 5
 SAVE_EVERY = 25
-RESULTS_PER_QUERY = 10
+RESULTS_PER_QUERY = 5
 
 # Matches twitter.com/<handle> or x.com/<handle>. Excludes non-profile paths
 # (search, intent, i/web/status, share, etc.). Handle = 1-15 chars [A-Za-z0-9_].
@@ -207,8 +207,19 @@ def pick_best_handle(handles: list[str], first: str, last: str,
     return best[0], best[2]
 
 
+def build_queries(first: str, last: str, firm: str) -> list[str]:
+    fn = first.strip()
+    ln = last.strip()
+    fr = firm.strip()
+    full = f"{fn} {ln}"
+    return [
+        f'"{full}" "{fr}" site:x.com',
+        f'"{full}" "{fr}" twitter',
+    ]
+
+
 def build_query(first: str, last: str, firm: str) -> str:
-    return f'"{first} {last}" "{firm}" (site:x.com OR site:twitter.com)'
+    return build_queries(first, last, firm)[0]
 
 
 def load_sample(sample_size: int, seed: int) -> pd.DataFrame:
@@ -250,9 +261,19 @@ def main() -> None:
                         help="Number of attorneys to sample (default: 100)")
     parser.add_argument("--seed", type=int, default=42,
                         help="Random seed (default: 42)")
+    parser.add_argument("--input-file", type=str, default="",
+                        help="CSV with Firm/First Name/Last Name columns to process instead of random sample")
+    parser.add_argument("--force", action="store_true",
+                        help="Re-query even if attorney already in output file")
     args = parser.parse_args()
 
-    sample = load_sample(args.sample, args.seed)
+    if args.input_file:
+        sample = pd.read_csv(args.input_file)
+        for col in ["Firm", "First Name", "Last Name"]:
+            sample[col] = sample[col].fillna("").astype(str).str.strip()
+        print(f"Loaded {len(sample)} rows from {args.input_file}")
+    else:
+        sample = load_sample(args.sample, args.seed)
     existing = load_existing()
     done_keys = set(zip(
         existing["Firm"].astype(str),
@@ -268,13 +289,25 @@ def main() -> None:
         for i, row in sample.iterrows():
             firm, first, last = row["Firm"], row["First Name"], row["Last Name"]
             key = (firm, first, last)
-            if key in done_keys:
+            if key in done_keys and not args.force:
                 continue
 
             print(f"[{i + 1}/{total}] {first} {last} @ {firm}")
-            status, data = search_with_retry(build_query(first, last, firm),
-                                             block_state)
-            handles = parse_results(data) if status == "ok" else []
+            # 여러 쿼리 패턴을 순서대로 시도, 후보 발견 시 중단
+            handles: list[str] = []
+            status = "ok"
+            for q in build_queries(first, last, firm):
+                status, data = search_with_retry(q, block_state)
+                if status == "ok":
+                    found = parse_results(data)
+                    for h in found:
+                        if h not in handles:
+                            handles.append(h)
+                    # 개인계정 후보가 나오면 다음 쿼리 스킵
+                    personal = [h for h in handles if classify_handle(h, first, last, firm)[0] > 0]
+                    if personal:
+                        break
+                time.sleep(0.3)
             top, reason = pick_best_handle(handles, first, last, firm)
 
             new_rows.append({

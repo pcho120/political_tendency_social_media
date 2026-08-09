@@ -1,0 +1,50 @@
+============================================================
+Building elite_accounts.csv
+============================================================
+
+[1/3] Congress legislators + Twitter handles
+  Fetching legislators-current.yaml … OK (537 legislators)
+  Fetching legislators-social-media.yaml … OK (519 entries)
+  Entries with Twitter handle: 506
+  Current legislators matched with handle: 506
+
+[2/3] Voteview DW-NOMINATE scores
+  Fetching Voteview DW-NOMINATE … OK (51,061 rows)
+  Unique members with DW-NOMINATE: 12394
+  Legislators matched with DW-NOMINATE: 506
+
+[3/3] Adding hardcoded supplement accounts
+  Supplement accounts: 114
+
+Wrote elite_accounts.csv
+
+============================================================
+SUMMARY
+============================================================
+Total rows       : 614
+
+Party breakdown:
+  Republican       309  (50.3%)
+  Democrat         302  (49.2%)
+  Independent        3  (0.5%)
+
+DW-NOMINATE range: -0.810 to 0.974
+Mean (Democrats) : -0.403
+Mean (Republicans): 0.520
+
+Ideology breakdown:
+  Conservative     272
+  Liberal          219
+  Moderate         123
+
+Source breakdown:
+  congress-legislators                 506
+  hardcoded-supplement                 108
+
+[VALIDATION] All checks passed.
+Total: 614
+party
+Republican     309
+Democrat       302
+Independent      3
+DW range: -0.81 to 0.974

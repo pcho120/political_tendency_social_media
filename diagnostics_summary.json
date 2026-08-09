@@ -1,0 +1,65 @@
+{
+  "name_category_breakdown": {
+    "Initial+Last": 2,
+    "Exact": 3,
+    "Rejected": 2,
+    "LastOnly": 3
+  },
+  "failure_reasons": {
+    "x_lookup_failure": 2
+  },
+  "serper_error_breakdown": {},
+  "serper_attempts_stats": {
+    "count_sampled": 0,
+    "min": null,
+    "max": null,
+    "avg": null
+  },
+  "top_100_rejected": [
+    {
+      "name": "Michael Miller",
+      "candidates": "@sarahd",
+      "top_score": null,
+      "final_score": null,
+      "reason": "x_lookup_failure",
+      "top_handle": "@sarahd"
+    },
+    {
+      "name": "Linda Moore",
+      "candidates": "@jim_leg",
+      "top_score": 30,
+      "final_score": 30,
+      "reason": "x_lookup_failure",
+      "top_handle": "@jim_leg"
+    }
+  ],
+  "threshold_sensitivity": {
+    "60": {
+      "candidate_pass": 8,
+      "no_candidates": 2
+    },
+    "70": {
+      "candidate_pass": 8,
+      "no_candidates": 2
+    },
+    "80": {
+      "no_match": 1,
+      "candidate_pass": 7,
+      "no_candidates": 2
+    },
+    "90": {
+      "no_match": 1,
+      "candidate_pass": 7,
+      "no_candidates": 2
+    }
+  },
+  "nickname_recoverable_counts": [],
+  "nickname_examples": [],
+  "labeled_metrics": {
+    "TP": 0,
+    "FP": 10,
+    "FN": 0,
+    "precision": 0.0,
+    "recall": null
+  }
+}

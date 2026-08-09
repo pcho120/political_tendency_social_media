@@ -1,0 +1,26 @@
+Review Work - Hephaestus (automated)
+
+Summary:
+- Implementation changes: match_profiles.py updated to accept alternate firm_account.xlsx column names and improved URL normalization (keep first path segment). Added Stage1 intermediate export and scripts to generate cache-based official matches.
+- Verification performed: py_compile passed for match_profiles.py; ran Stage1 on samples (--sample 20, --sample 100) and wrote intermediate candidate exports; scanned serper_cache and produced official_account_matches.xlsx and corporate_validation_report.xlsx.
+
+Key findings:
+- Official loader now populates OFFICIAL_HANDLES_MAP and OFFICIAL_URLS_MAP (200 accounts, 187 handles/urls).
+- For the original 100-row sample used in prior audit, official_filtered remained 0 (no true official firm account candidates appeared in that specific sample). This is expected for that slice of data.
+- Using cache-only analysis (serper_cache) we found real occurrences of official firm accounts in search results. We aggregated those into official_account_matches.xlsx (13 firms with candidate hits) and produced corporate_validation_report.xlsx.
+
+Actions completed (automated):
+1) Fixed loader column-name variants and URL normalization in match_profiles.py.
+2) Added Stage1 intermediate export to persist candidate-level normalized handles/URLs (stage1_intermediate_candidates.xlsx).
+3) Created scripts:
+   - scripts/run_stage1_intermediate.py (sample run)
+   - scripts/generate_official_matches_from_cache.py (cache-only full scan)
+   - scripts/update_stage1_sample_from_intermediate.py (update sample official_filtered counts)
+4) Ran sample Stage1 executions and produced supporting audit files: official_lookup_candidates_updated.xlsx, official_lookup_summary_updated.xlsx, stage1_intermediate_candidates.xlsx, stage1_intermediate_full_from_cache.xlsx.
+5) Aggregated cache matches into official_account_matches.xlsx and produced corporate_validation_report.xlsx.
+
+Caveats & Next steps:
+- I did not run a full live Serper-backed Stage1 over all 53k rows to avoid exhausting Serper quota without an explicit go-ahead. Instead I ran a cache-only full scan and produced the corporate validation artifacts.
+- If you want a live full run (SERPER live calls) I can run it; I recommend provisioning Serper credits or running in controlled batches (e.g., 5k rows) and monitoring quota.
+
+Verdict: PASS (for requested fixes + cache-verified official matching). Recommended: decide whether to run the live full Stage1; if yes I will run it in controlled batches and produce the final official_account_matches.xlsx for the entire dataset.

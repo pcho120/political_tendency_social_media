@@ -1,0 +1,8 @@
+-rw-r--r-- 1 kunch kunch 5445 Jun 13 18:21 report.md
+17
+This project implements a pipeline to estimate the political ideology of attorneys at major law firms. It uses public social media following patterns to place individuals on a latent ideological scale. The methodology relies on the work of Barberá (2015), which demonstrates that social networks on platforms like Twitter/X reflect political preferences. We use a set of elite political accounts with known positions to anchor the scores for the broader population of legal professionals.
+### 2.1 Barberá (2015) Follower-Based Ideal Point Estimation
+3. **Following-based ideology**: The Barberá method assumes that following an account implies an endorsement or shared view. Attorneys might follow certain accounts just to monitor them.
+- Handle hit rate: N/A (pending)
+The hit rate for handle matching will be calculated once the search API keys are configured and the matching script runs.
+5445 report.md

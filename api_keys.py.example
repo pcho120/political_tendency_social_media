@@ -1,0 +1,4 @@
+# api_keys.py.example — copy this to api_keys.py and fill in real keys
+SERPER_API_KEY = "YOUR_SERPER_KEY_HERE"
+TWITTER_BEARER_TOKEN = "YOUR_TWITTER_BEARER_HERE"
+ANTHROPIC_API_KEY = "YOUR_ANTHROPIC_KEY_HERE"

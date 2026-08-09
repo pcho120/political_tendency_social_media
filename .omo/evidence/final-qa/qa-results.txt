@@ -1,0 +1,123 @@
+=== PIPELINE QA RUN: Sat Jun 13 18:25:47 EDT 2026 ===
+
+================================================================
+### Step 1: check_env.py ###
+================================================================
+WARNING: The following API keys are not configured:
+  - SERPER_API_KEY is placeholder
+  - TWITTER_BEARER_TOKEN is placeholder
+  - ANTHROPIC_API_KEY is placeholder
+Edit api_keys.py and replace placeholder values before running pipeline scripts.
+EXIT_CODE: 0
+
+================================================================
+### Step 2: attorney_list_split.xlsx check ###
+================================================================
+attorney_list_split.xlsx: 53467 rows, columns OK
+Columns: ['Firm', 'Attorney Name', 'First Name', 'Last Name', 'Title', 'Profile URL']
+EXIT_CODE: 0
+
+================================================================
+### Step 3: x_test.py import check (no API call) ###
+================================================================
+x_test importable OK
+EXIT_CODE: 0
+
+================================================================
+### Step 4: verify_handles.py graceful run ###
+================================================================
+WARNING: TWITTER_BEARER_TOKEN looks like a placeholder. Running in dry-run mode; all rows will be marked Verified=False.
+WARNING: attorney_x_handles.xlsx not found. Writing empty output.
+Wrote empty attorney_handles_verified.xlsx.
+EXIT_CODE: 
+
+================================================================
+### Step 5: collect_followings.py --dry-run ###
+================================================================
+[WARN] TWITTER_BEARER_TOKEN looks like a placeholder — treating as implicit dry-run.
+[INFO] 0 verified attorneys loaded.
+[WARN] 'user_id' column not found in elite_accounts.csv — elite_user_id_set will be empty.
+[INFO] Following collection will be skipped (no user_ids to intersect against).
+[INFO] Resuming: 0 attorneys already processed.
+[WARN] No user_id column found in attorneys file. Cannot collect followings.
+[INFO] Expected one of: user_id, attorney_user_id, twitter_id, id
+[INFO] Saved 0 rows to attorney_followings.parquet.
+EXIT_CODE: 
+
+================================================================
+### Step 6a: score_attorneys.py run ###
+================================================================
+No data available — wrote empty attorneys_scored.csv
+EXIT_CODE: 0
+
+### Step 6b: attorneys_scored.csv columns check ###
+attorneys_scored.csv cols: ['attorney_user_id', 'Firm', 'First Name', 'Last Name', 'theta', 'n_elite_followed', 'confidence', 'ideology_label']
+rows: 0
+EXIT_CODE: 0
+
+================================================================
+### Step 7a: aggregate_firms.py run ###
+================================================================
+No scored data — wrote empty firm_summary.csv
+EXIT_CODE: 0
+
+### Step 7b: firm_summary.csv columns check ###
+firm_summary.csv cols: ['Firm', 'n_attorneys', 'n_scored', 'mean_theta', 'std_theta', 'pct_liberal', 'pct_moderate', 'pct_conservative', 'confidence']
+rows: 0
+EXIT_CODE: 0
+
+================================================================
+### Step 8: elite_accounts.csv check ###
+================================================================
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    assert d_pct >= 0.40, f'Too few Democrats: {d_pct:.1%}'
+           ^^^^^^^^^^^^^
+AssertionError: Too few Democrats: 0.0%
+EXIT_CODE: 1
+
+================================================================
+### Step 9: report.md check ###
+================================================================
+report.md: 5439 chars, OK
+EXIT_CODE: 0
+
+=== QA RUN COMPLETE: Sat Jun 13 18:26:01 EDT 2026 ===
+
+================================================================
+=== POST-RUN ANALYSIS (exit-code confirmation, root causes) ===
+================================================================
+
+Step 4 exit code (no pipe): 0  ✅ (zsh PIPESTATUS blank was pipe artifact)
+Step 5 exit code (no pipe): 0  ✅ (same pipe artifact)
+
+elite_accounts.csv structure:
+  - Rows: 614
+  - Columns: handle, name, party, dw_nominate, ideology_label, source
+  - party values: 'D' (49.2%) / 'R' (50.3%) / 'I' (0.5%)  -- NOT 'Democrat'/'Republican'
+  - user_id column: ABSENT  ← secondary finding
+
+Step 8 root cause:
+  QA assertion uses df['party']=='Democrat' but actual values are 'D'/'R'
+  Result: 0.0% Democrats → AssertionError: Too few Democrats: 0.0%
+
+================================================================
+=== VERDICT SUMMARY ===
+================================================================
+
+Step 1 check_env.py                PASS  (WARNING printed, exit 0)
+Step 2 attorney_list_split.xlsx    PASS  (53467 rows, columns OK)
+Step 3 x_test import               PASS  (importable, no crash)
+Step 4 verify_handles.py           PASS  (placeholder+missing input warning, exit 0, empty xlsx written)
+Step 5 collect_followings dry-run  PASS  (placeholder warning, dry-run, exit 0)
+Step 6 score_attorneys.py          PASS  (empty CSV, correct 8 columns)
+Step 7 aggregate_firms.py          PASS  (empty CSV, correct 9 columns)
+Step 8 elite_accounts.csv          FAIL  (party='D'/'R' not 'Democrat'/'Republican' → assertion 0.0%)
+Step 9 report.md                   PASS  (5439 chars, Barberá + hit rate present)
+
+Secondary finding (not a crash, but will silently break real-run):
+  elite_accounts.csv missing 'user_id' column — collect_followings.py
+  warns gracefully but elite_user_id_set will always be empty,
+  meaning no followings would be collected against elite accounts
+  even with a real TWITTER_BEARER_TOKEN.
+

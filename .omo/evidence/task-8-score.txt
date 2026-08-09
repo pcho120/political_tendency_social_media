@@ -1,0 +1,4 @@
+syntax OK
+No data available — wrote empty attorneys_scored.csv
+cols: ['attorney_user_id', 'Firm', 'First Name', 'Last Name', 'theta', 'n_elite_followed', 'confidence', 'ideology_label']
+rows: 0
